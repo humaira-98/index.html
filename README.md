@@ -104,7 +104,7 @@ httpd.serve_forever()
 ```
 
 OUTPUT:
-<img width="1920" height="1020" alt="Screenshot 2026-12-07 115650" src="https://github.com/user-attachments/assets/f2741dab-683a-4a00-bdb7-b2437ac3544b" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-07 115712" src="https://github.com/user-attachments/assets/688db798-6445-401d-9a3e-d3c01f9d4661" />
 <img width="1920" height="1020" alt="Screenshot 2026-12-07 115650" src="https://github.com/user-attachments/assets/80422cb1-ccef-4f26-90b0-a87d5682f786" />
 
 RESULT:
